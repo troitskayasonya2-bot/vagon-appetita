@@ -1,0 +1,21 @@
+/* The train surrounds gameplay. The ticket office owns only the intro screen. */
+body{background:#637460}
+body:not(.is-intro){background:#bebcbb url('./assets/train-exterior.png') center/100% 100% no-repeat}
+#viewport{--frame-width:min(80vw,123.2dvh,1280px);width:var(--frame-width);height:calc(var(--frame-width) / 1.6);transform:none;border-radius:0;box-shadow:none;--safe-top:0px;--safe-bottom:0px;--safe-left:0px;--safe-right:0px}
+body:not(.is-intro) #viewport{transform:translateY(-3.5dvh);border-radius:clamp(24px,3.2vw,52px);box-shadow:0 0 0 3px #53564e,0 0 0 7px #d6d7d0,0 0 0 9px #92948f,0 7px 15px #302d2930}
+#header{background:#c2cbb0}
+/* Keep the established touch layouts readable; do not shrink portrait into a letterbox. */
+@media(pointer:coarse) and (max-width:1100px){
+ body:not(.is-intro){background-image:none}
+ #viewport{width:calc(100vw - 24px);height:calc(100dvh - 24px);transform:none;border-radius:0}
+ body:not(.is-intro) #viewport{transform:none;border-radius:22px}
+}
+@media(pointer:coarse) and (max-width:600px) and (orientation:portrait){
+ #viewport{width:100vw;height:100dvh;border-radius:0;box-shadow:none;--safe-top:env(safe-area-inset-top,0px);--safe-bottom:env(safe-area-inset-bottom,0px);--safe-left:env(safe-area-inset-left,0px);--safe-right:env(safe-area-inset-right,0px)}
+ body:not(.is-intro) #viewport{border-radius:0;box-shadow:none}
+}
+
+/* The opening ticket stands alone on the page, without a game window behind it. */
+body.is-intro #viewport{background:transparent}
+body.is-intro #scene{visibility:hidden}
+body.is-intro #overlay{background:transparent;backdrop-filter:none}

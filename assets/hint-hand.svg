@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="925" viewBox="230 150 720 925" fill="none">
+  <title>Рука с красной манжетой — подсказка перетаскивания</title>
+  <defs>
+    <linearGradient id="skin" x1="320" y1="230" x2="834" y2="899" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFB582"/><stop offset=".55" stop-color="#FFAE7B"/><stop offset="1" stop-color="#FFB589"/>
+    </linearGradient>
+    <linearGradient id="cuff" x1="550" y1="932" x2="869" y2="1004" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B5132C"/><stop offset=".55" stop-color="#AA1029"/><stop offset="1" stop-color="#B5132C"/>
+    </linearGradient>
+    <path id="hand" d="M360 165C318 161 289 193 305 248C319 291 356 358 382 421C418 499 441 565 436 605C435 620 430 610 419 601C374 564 342 550 308 555C266 559 242 580 241 606C237 634 257 654 283 676C319 702 332 716 352 751C387 808 399 834 445 865C483 894 525 911 546 943L876 892C863 849 863 821 875 781C891 738 911 683 913 628C919 562 890 497 851 458C827 435 807 425 782 429C751 392 706 380 663 397C620 359 570 353 523 394C491 337 457 269 420 209C402 181 384 165 360 165Z"/>
+    <clipPath id="hand-clip"><use href="#hand"/></clipPath>
+  </defs>
+  <!-- Continuous skin silhouette underneath all shadows and the overlapping cuff. -->
+  <use href="#hand" fill="url(#skin)"/>
+  <g clip-path="url(#hand-clip)" fill="#E99060">
+    <path d="M301 217C320 265 354 320 379 373C413 441 441 506 459 568C473 611 482 638 475 652C469 666 448 659 435 648C422 635 411 614 402 589C418 600 431 618 436 605C441 565 418 499 382 421C356 358 319 291 305 248Z"/>
+    <path d="M523 394C545 418 591 455 586 475C583 493 573 474 562 455C546 432 534 412 523 394Z"/>
+    <path d="M663 397C682 411 719 450 716 476C714 491 706 476 695 454C684 434 673 416 663 397Z"/>
+    <path d="M782 429C801 444 833 479 822 497C815 509 812 490 800 469Z"/>
+    <path d="M900 548C933 646 895 725 876 781C865 815 868 838 874 864L852 871C816 848 807 824 820 780C835 733 847 702 862 668C884 620 899 590 900 548Z"/>
+    <path d="M243 623C259 651 306 665 342 690C378 717 385 764 421 792C456 827 482 835 522 852C568 869 583 900 600 938L548 949C527 919 492 898 445 865C398 834 385 806 352 751C334 718 319 702 283 676C262 658 246 640 243 623Z"/>
+  </g>
+  <use href="#hand" stroke="#C8865A" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M872 837C893 832 902 851 910 877L932 939C941 968 918 986 893 996C802 1032 655 1079 559 1050C526 1044 517 1024 516 1002L514 956C512 939 520 925 536 917L548 932C615 945 790 902 872 852Z" fill="url(#cuff)"/>
+</svg>

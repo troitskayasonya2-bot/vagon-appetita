@@ -1,0 +1,12 @@
+.screen-sound {
+  display:grid;place-items:center;width:max(44px,var(--screen-sound-art));height:max(44px,var(--screen-sound-art));
+  padding:0;border:0;border-radius:10px;background:transparent;cursor:pointer;touch-action:manipulation;
+}
+.screen-sound img {
+  display:block;width:var(--screen-sound-art);height:var(--screen-sound-art);pointer-events:none;filter:none;
+  transform:scale(1);transform-origin:center;transition:transform 180ms cubic-bezier(.2,.8,.2,1);
+}
+.screen-sound[aria-pressed="true"] img {transform:scale(.72)}
+.screen-sound:active img {transform:scale(.94)}
+.screen-sound[aria-pressed="true"]:active img {transform:scale(.68)}
+@media(prefers-reduced-motion:reduce){.screen-sound img{transition:none}}

@@ -1,0 +1,396 @@
+{
+  "window": {
+    "src": "./assets/live-window.svg",
+    "width": 1242.0,
+    "height": 424.35,
+    "node": "309:16"
+  },
+  "door": {
+    "src": "./assets/live-door.svg",
+    "width": 318.0,
+    "height": 572.4,
+    "node": "309:35"
+  },
+  "seat": {
+    "src": "./assets/live-seat.svg",
+    "width": 192.0,
+    "height": 336.0,
+    "node": "309:51"
+  },
+  "curtain": {
+    "src": "./assets/live-curtain.svg",
+    "width": 209.0,
+    "height": 399.0,
+    "node": "309:82"
+  },
+  "number": {
+    "src": "./assets/live-number.svg",
+    "width": 110.0,
+    "height": 46.2,
+    "node": "309:98"
+  },
+  "towel": {
+    "src": "./assets/live-towel.svg",
+    "width": 119.0,
+    "height": 203.0,
+    "node": "309:114"
+  },
+  "dad": {
+    "src": "./assets/live-dad.svg",
+    "width": 528.0,
+    "height": 517.0,
+    "node": "309:134"
+  },
+  "counter": {
+    "src": "./assets/live-counter.svg",
+    "width": 1600.0,
+    "height": 440.0,
+    "node": "309:837"
+  },
+  "stack2": {
+    "src": "./assets/stack2.svg",
+    "width": 500.0,
+    "height": 370.0,
+    "node": "309:847"
+  },
+  "stack3": {
+    "src": "./assets/stack3.svg",
+    "width": 500.0,
+    "height": 370.0,
+    "node": "309:876"
+  },
+  "tray": {
+    "src": "./assets/live-tray.svg",
+    "width": 680.8,
+    "height": 257.6,
+    "node": "309:908"
+  },
+  "box2": {
+    "src": "./assets/box2.svg",
+    "width": 500.0,
+    "height": 300.0,
+    "node": "199:2"
+  },
+  "box3": {
+    "src": "./assets/live-box3.svg",
+    "width": 280.0,
+    "height": 168.0,
+    "node": "309:917"
+  },
+  "doily": {
+    "src": "./assets/live-doily.svg",
+    "width": 171.6,
+    "height": 81.51,
+    "node": "309:941"
+  },
+  "tea": {
+    "src": "./assets/live-tea.svg",
+    "width": 176.0,
+    "height": 209.0,
+    "node": "309:970"
+  },
+  "puree": {
+    "src": "./assets/puree.svg",
+    "width": 300.0,
+    "height": 240.0,
+    "node": "203:2"
+  },
+  "pasta": {
+    "src": "./assets/pasta.svg",
+    "width": 300.0,
+    "height": 240.0,
+    "node": "206:2"
+  },
+  "cutlet": {
+    "src": "./assets/cutlet.svg",
+    "width": 360.0,
+    "height": 280.0,
+    "node": "208:2"
+  },
+  "sausage": {
+    "src": "./assets/sausage.svg",
+    "width": 330.0,
+    "height": 250.0,
+    "node": "216:2"
+  },
+  "vegetables": {
+    "src": "./assets/vegetables.svg",
+    "width": 340.0,
+    "height": 260.0,
+    "node": "218:2"
+  },
+  "cake": {
+    "src": "./assets/cake.svg",
+    "width": 350.0,
+    "height": 300.0,
+    "node": "222:2"
+  },
+  "supply-puree": {
+    "src": "./assets/live-supply-puree.svg",
+    "width": 244.8,
+    "height": 165.6,
+    "node": "309:997"
+  },
+  "supply-pasta": {
+    "src": "./assets/supply-pasta.svg",
+    "width": 340.0,
+    "height": 230.0,
+    "node": "309:1014"
+  },
+  "supply-cutlet": {
+    "src": "./assets/supply-cutlet.svg",
+    "width": 340.0,
+    "height": 230.0,
+    "node": "309:1569"
+  },
+  "supply-sausage": {
+    "src": "./assets/live-supply-sausage.svg",
+    "width": 244.8,
+    "height": 165.6,
+    "node": "309:2237"
+  },
+  "supply-vegetables": {
+    "src": "./assets/supply-vegetables.svg",
+    "width": 340.0,
+    "height": 230.0,
+    "node": "309:2299"
+  },
+  "supply-cake": {
+    "src": "./assets/live-supply-cake.svg",
+    "width": 244.8,
+    "height": 165.6,
+    "node": "309:2503"
+  },
+  "pause": {
+    "src": "./assets/live-pause.svg",
+    "width": 64.0,
+    "height": 64.0,
+    "node": "309:3017"
+  },
+  "logos": {
+    "src": "./assets/live-logos.svg",
+    "width": 340.0,
+    "height": 84.0,
+    "node": "319:2"
+  },
+  "sound-on": {
+    "src": "./assets/sound-on.svg",
+    "width": 64.0,
+    "height": 64.0,
+    "node": "327:3"
+  },
+  "sound-off": {
+    "src": "./assets/sound-off.svg",
+    "width": 64.0,
+    "height": 64.0,
+    "node": "327:6"
+  },
+  "timer": {
+    "src": "./assets/timer.svg",
+    "width": 280.0,
+    "height": 100.0,
+    "node": "309:2999"
+  },
+  "score": {
+    "src": "./assets/score.svg",
+    "width": 180.0,
+    "height": 80.0,
+    "node": "309:3011"
+  },
+  "wall": {
+    "src": "./assets/wall.svg",
+    "width": 1600.0,
+    "height": 580.0,
+    "node": "309:4"
+  },
+  "rack": {
+    "src": "./assets/rack.svg",
+    "width": 351.561,
+    "height": 62.0003,
+    "node": "309:61"
+  },
+  "order-shadow": {
+    "src": "./assets/order-shadow.svg",
+    "width": 648.8,
+    "height": 194.04,
+    "node": "309:198"
+  },
+  "order-paper": {
+    "src": "./assets/order-paper.svg",
+    "width": 648.8,
+    "height": 194.04,
+    "node": "309:199"
+  },
+  "order-title": {
+    "src": "./assets/order-title.svg",
+    "width": 130.3047,
+    "height": 19.343,
+    "node": "309:200"
+  },
+  "meloman": {
+    "src": "./assets/cast-meloman.svg",
+    "width": 480,
+    "height": 470,
+    "node": "35:1665"
+  },
+  "grandma": {
+    "src": "./assets/cast-grandma.svg",
+    "width": 480,
+    "height": 470,
+    "node": "35:1706"
+  },
+  "grandpa": {
+    "src": "./assets/cast-grandpa.svg",
+    "width": 480,
+    "height": 470,
+    "node": "35:1762"
+  },
+  "teen": {
+    "src": "./assets/cast-teen.svg",
+    "width": 480,
+    "height": 470,
+    "node": "35:1806"
+  },
+  "ticket-girl": {
+    "src": "./assets/cast-ticket-girl.svg",
+    "width": 480,
+    "height": 470,
+    "node": "35:1853"
+  },
+  "tourist": {
+    "src": "./assets/cast-tourist.svg",
+    "width": 480,
+    "height": 470,
+    "node": "35:1897"
+  },
+  "baby": {
+    "src": "./assets/cast-baby.svg",
+    "width": 480,
+    "height": 470,
+    "node": "35:1939"
+  },
+  "schoolgirl": {
+    "src": "./assets/cast-schoolgirl.svg",
+    "width": 480,
+    "height": 470,
+    "node": "35:1966"
+  },
+  "sailor-grandma": {
+    "src": "./assets/cast-sailor-grandma.svg",
+    "width": 480,
+    "height": 470,
+    "node": "35:2007"
+  },
+  "ticket-number1": {
+    "src": "./assets/ticket-number1.svg",
+    "width": 16.3146,
+    "height": 19.0845,
+    "node": "342:2"
+  },
+  "ticket-step2b": {
+    "src": "./assets/ticket-step2b.svg",
+    "width": 185.7116,
+    "height": 18.4567,
+    "node": "342:2"
+  },
+  "ticket-pattern": {
+    "src": "./assets/ticket-pattern.svg",
+    "width": 900.0,
+    "height": 496.0,
+    "node": "342:2"
+  },
+  "ticket-number2": {
+    "src": "./assets/ticket-number2.svg",
+    "width": 19.6662,
+    "height": 19.343,
+    "node": "342:2"
+  },
+  "ticket-step2a": {
+    "src": "./assets/ticket-step2a.svg",
+    "width": 308.4545,
+    "height": 24.2273,
+    "node": "342:2"
+  },
+  "ticket-number3": {
+    "src": "./assets/ticket-number3.svg",
+    "width": 20.5433,
+    "height": 19.4261,
+    "node": "342:2"
+  },
+  "ticket-subtitle60": {
+    "src": "./assets/ticket-subtitle60.svg",
+    "width": 170.5234,
+    "height": 24.4858,
+    "node": "342:2"
+  },
+  "ticket-border": {
+    "src": "./assets/ticket-border.svg",
+    "width": 900.0,
+    "height": 496.0,
+    "node": "342:2"
+  },
+  "ticket-subtitle1": {
+    "src": "./assets/ticket-subtitle1.svg",
+    "width": 359.4666,
+    "height": 24.7812,
+    "node": "342:2"
+  },
+  "ticket-button": {
+    "src": "./assets/ticket-button.svg",
+    "width": 177.0,
+    "height": 30.0,
+    "node": "342:2"
+  },
+  "ticket-step1": {
+    "src": "./assets/ticket-step1.svg",
+    "width": 340.5668,
+    "height": 24.7812,
+    "node": "342:2"
+  },
+  "ticket-step3": {
+    "src": "./assets/ticket-step3.svg",
+    "width": 359.8082,
+    "height": 23.0732,
+    "node": "342:2"
+  },
+  "ticket-title": {
+    "src": "./assets/ticket-title.svg",
+    "width": 324.8125,
+    "height": 41.0,
+    "node": "342:2"
+  },
+  "ticket-paper": {
+    "src": "./assets/ticket-paper.svg",
+    "width": 900.0,
+    "height": 496.0,
+    "node": "342:2"
+  },
+  "ticket-perforation": {
+    "src": "./assets/ticket-perforation.svg",
+    "width": 900.0,
+    "height": 496.0,
+    "node": "342:2"
+  },
+  "window-frame": {
+    "src": "./assets/responsive-window-frame.svg",
+    "width": 1242,
+    "height": 424.35,
+    "node": "309:16"
+  },
+  "window-view": {
+    "src": "./assets/responsive-window-view.svg",
+    "width": 1074,
+    "height": 325,
+    "node": "309:16"
+  },
+  "order-salad-wide": {
+    "src": "./assets/order-salad-wide.svg",
+    "width": 240,
+    "height": 140
+  },
+  "order-salad-tall": {
+    "src": "./assets/order-salad-tall.svg",
+    "width": 180,
+    "height": 198
+  }
+}

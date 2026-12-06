@@ -1,0 +1,37 @@
+/* Illustrated reactions; these layers never participate in pointer hit testing. */
+.round-launch { position: absolute; inset: 0 0 12%; z-index: 24; display: grid; place-items: center; padding: 16px; pointer-events: none; }
+.round-launch span { color: #a10f33; font: 600 clamp(28px, 5vw, 64px)/1.15 Inter, Arial, sans-serif; white-space: nowrap; text-align: center; paint-order: stroke fill; -webkit-text-stroke: 7px #fff3d9; text-shadow: 0 4px 0 #fff3d9, 0 6px 12px #51342726; }
+#order.packed-order .order-item.fulfilled:after {
+  content: ''; width: 34px; height: 30px; right: -4px; bottom: -4px;
+  background: url('./assets/order-collected.svg') center / contain no-repeat;
+  border: 0; border-radius: 0; box-shadow: none;
+  transform: rotate(-7deg); pointer-events: none;
+}
+#order .order-salad { display: block; width: 100%; height: 100%; pointer-events: none; }
+#order.is-speaking { display: flex; align-items: center; }
+#order.is-speaking { transition: opacity .42s ease-out; }
+#order.is-speaking.reply-leaving { opacity: 0 !important; }
+#order.is-speaking > .sprite, #order.is-speaking > .order-items { display: none !important; }
+.guest-reply { display: none; margin: 0; padding: 14px 18px; font-weight: 600; line-height: 1.18; color: #513427; }
+#order.is-speaking .guest-reply { display: block; }
+.guest-reply-reserve { visibility: hidden; }
+.guest-reply-ink { position: absolute; inset: 14px 18px; }
+.guest-reply { position: relative; }
+.points-burst { position: absolute; z-index: 15; display: flex; align-items: center; gap: 5px; color: #A10F33; font-weight: 600; line-height: 1; white-space: nowrap; pointer-events: none; transform-origin: center; }
+.points-burst span { paint-order: stroke fill; -webkit-text-stroke: 3px #FFF3D9; }
+.points-burst svg { flex: none; overflow: visible; filter: drop-shadow(0 1px 0 #fff3d9); }
+/* Guidance has its own quiet caption; the order heading always names the guest. */
+#hint-label,#feedback.feedback-note {
+  z-index:14;margin:0;padding:0;border:0;border-radius:0;background:none;box-shadow:none;
+  color:#a10f33;font-weight:600;line-height:1.2;align-items:center;white-space:nowrap;
+  pointer-events:none;text-align:center;justify-content:center;-webkit-text-stroke:0;
+}
+#order .guest-name{position:absolute;display:flex;align-items:center;margin:0;padding:0;font-family:Inter,Arial,sans-serif;font-weight:600;line-height:1.15;white-space:nowrap;color:#513427}
+#order.is-speaking .guest-name{display:none}
+#order.packed-order .order-item.incorrect .item-art { filter: none; }
+#order.packed-order .order-item.incorrect:before { content: ''; position: absolute; z-index: 4; inset: -2px; border: 2px solid #B5132C; border-radius: 48% 45% 47% 42%; transform: rotate(-8deg); pointer-events: none; }
+
+#hint-label[data-caption=true],#feedback.feedback-note[data-caption=true]{background:#fff5e5;border-radius:5px}
+
+/* Text coaching is removed; the approved animated hand remains the tutorial cue. */
+#hint-label,#feedback.feedback-note{display:none!important}

@@ -1,0 +1,12 @@
+/* A separate full-screen counter; the compact game field keeps its own layout. */
+body.is-intro #overlay.office-mode{
+  position:fixed;inset:0;width:100%;height:100dvh;padding:0;display:block;
+  overflow:hidden;isolation:isolate;backdrop-filter:none;
+  background:#a7a9aa url('./assets/ticket-office-background.png') center/100% 100% no-repeat;
+}
+body.is-intro #overlay.office-mode.office-portrait{background-size:132% 100%}
+.ticket-clip{position:absolute;left:0;right:0;top:19.8%;bottom:0;overflow:hidden}
+.ticket-motion{position:absolute;will-change:transform;filter:drop-shadow(0 10px 9px #302b292b)}
+.office-mode .dialog.ticket-dialog{margin:0;transform-origin:top left}
+body:not(.using-pointer) .office-mode .ticket-dialog #primary:focus-visible{outline:3px solid #673d2a;outline-offset:5px}
+.office-mode .ticket-dialog #primary:disabled{opacity:1;cursor:default}

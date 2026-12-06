@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#a8b592">
+  <title>Вагон аппетита — ВкусВилл × РЖД</title>
+  <link rel="icon" href="./assets/live-supply-puree.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./result-screen.css">
+  <link rel="stylesheet" href="./campaign-section.css">
+  <link rel="stylesheet" href="./train-frame.css">
+  <link rel="stylesheet" href="./ticket-intro.css">
+  <link rel="stylesheet" href="./start-screen.css">
+  <link rel="stylesheet" href="./game-feedback.css">
+<link rel="stylesheet" href="./sound-control.css">
+</head>
+<body class="using-pointer is-intro is-splash">
+  <section id="start-screen" aria-labelledby="start-title">
+    <div class="start-canvas">
+      <img class="start-prop start-napkin" src="./assets/start-napkin.png" alt="" draggable="false">
+      <img class="start-prop start-lunch" src="./assets/start-lunch.png" alt="" draggable="false">
+      <img class="start-prop start-tea" src="./assets/start-tea.png" alt="" draggable="false">
+      <img class="start-prop start-cake" src="./assets/start-cake.png" alt="" draggable="false">
+      <img class="start-logos" src="./assets/live-logos.svg" alt="ВкусВилл × РЖД" draggable="false">
+      <button id="start-sound" type="button" aria-label="Выключить звук" aria-pressed="false"><img src="./assets/sound-on.svg" alt="" draggable="false"></button>
+      <h1 id="start-title"><img src="./assets/start-title.svg" alt="Вагон аппетита" draggable="false" fetchpriority="high"></h1>
+      <p class="start-tagline">Поезд следует<span class="start-phone-break"><br></span><span class="start-wide-space"> </span>со всеми перекусами.</p>
+      <p class="start-description">Собери обеды для попутчиков<span class="start-phone-break"><br></span><span class="start-wide-space"> </span>за 60 секунд.</p>
+      <button id="start-play" type="button" disabled>Начать игру</button>
+      <p id="start-status" role="status">Загружаем игру…</p>
+    </div>
+  </section>
+  <div id="start-transition" aria-hidden="true" hidden></div>
+  <main id="viewport" aria-label="Вагон аппетита" inert>
+    <div id="scene" aria-label="Игровое поле">
+      <div id="scenery" aria-hidden="true"></div>
+      <button id="guest" class="guest unstyled" aria-label="Гость — отдать поднос"></button>
+      <section id="order" aria-label="Мой заказ"></section>
+      <div id="station"></div>
+      <div id="tray" role="button" tabindex="0" aria-label="Поднос — перетащить гостю" data-drag="tray"></div>
+      <div id="supplies"></div>
+      <div id="header">
+        <svg class="hud-text" width="1600" height="100" viewBox="0 0 1600 100" aria-hidden="true">
+          <text id="time-value" x="1047.6" y="64.6">01:00</text>
+          <g id="score-star"><path d="m12 2 3 6.1 6.7 1-4.85 4.73 1.15 6.67-6-3.15-6 3.15 1.15-6.67L2.3 9.1l6.7-1Z" fill="#ffdb27" stroke="#a10f33" stroke-width="1.3" stroke-linejoin="round"/></g>
+          <text id="score-value" x="1268" y="68">0</text>
+        </svg>
+        <output id="time-accessible" class="sr-only" aria-label="Осталось времени"></output>
+        <output id="score-accessible" class="sr-only" aria-label="Очки" aria-live="off"></output>
+        <button id="pause" class="control unstyled" aria-label="Пауза"></button>
+        <button id="sound" class="control unstyled" aria-label="Выключить звук" aria-pressed="false"></button>
+      </div>
+      <div id="drop-cue" aria-hidden="true"></div>
+      <div id="hint" aria-hidden="true">
+        <img class="hint-finger" src="./assets/hint-hand.svg" width="48" height="61.667" alt="" draggable="false">
+      </div>
+      <p id="hint-label"></p>
+      <p id="feedback" role="status" aria-live="polite"></p>
+      <div id="drag-layer" aria-hidden="true"></div>
+    </div>
+    <div id="overlay" class="overlay" hidden role="dialog" aria-modal="true" aria-labelledby="dialog-title">
+      <div class="dialog">
+        <div id="ticket-art" aria-hidden="true" hidden></div>
+        <p id="dialog-eyebrow">ВкусВилл × РЖД</p>
+        <p id="round-points" hidden></p>
+        <h1 id="dialog-title">Вагон аппетита</h1>
+        <p id="dialog-description">Собери обеды и накорми попутчиков до отправления.</p>
+        <ol id="rules"><li>Выбери подходящий бокс.</li><li>Перетяни еду и отпусти над подносом.</li><li>Готовый заказ отдай гостю.</li></ol>
+        <p id="load-status" role="status">Собираем питательный состав…</p>
+        <button id="primary" class="primary" disabled>Сыто-поехало!</button>
+        <button id="secondary" class="secondary" hidden>Начать заново</button>
+      </div>
+    </div>
+  </main>
+  <div id="orientation" hidden><p>Поверни телефон горизонтально — так удобнее собирать обеды.</p><button id="portrait-play">Продолжить так</button></div>
+  <p class="sr-only" id="live" aria-live="polite"></p>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

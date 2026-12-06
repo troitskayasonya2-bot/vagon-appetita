@@ -1,0 +1,84 @@
+@font-face{font-family:Inter;src:url('./assets/Inter-Regular.ttf') format('truetype');font-weight:400;font-display:swap}
+#result-screen .campaign-continuation{font-weight:500}
+#result-screen .campaign-wrap{width:min(1280px,calc(100% - 96px));margin-inline:auto}
+#result-screen .campaign-eyebrow{margin:0 0 18px;font-size:14px;line-height:1.4;letter-spacing:.09em;text-transform:uppercase;font-weight:600}
+#result-screen .campaign-continuation h2{font-size:clamp(38px,4.3vw,60px);line-height:1.06;letter-spacing:-.045em;font-weight:600;margin:0;color:#a10f33}
+#result-screen .campaign-cta{display:flex;align-items:center;justify-content:center;min-height:60px;width:fit-content;max-width:100%;padding:16px 24px;border:2px solid #fff2db;border-radius:15px;background:#a10f33;color:#fff2db;text-decoration:none;font:600 20px/1.25 Inter,Arial,sans-serif;text-align:center;cursor:pointer;transition:background .15s}
+#result-screen .campaign-cta:hover{background:#8c102e}
+#result-screen .campaign-cta:active{transform:translateY(1px)}
+/* Same wall as the result. The seat crosses the section boundary, like the approved PNG. */
+#result-screen .campaign-entry{position:relative;isolation:isolate;scroll-margin-top:140px;margin:0;padding:0}
+#result-screen .campaign-entry:before{content:'';position:absolute;left:0;right:0;bottom:0;height:25%;z-index:-1;background:linear-gradient(150deg,#f7ddad 10%,#eac693 62%,#d4aa7e);border-top:14px double #fff2db;box-shadow:0 -2px 0 #ae966f55}
+#result-screen .campaign-entry-grid{position:relative;display:grid;grid-template-columns:43% 57%;min-height:clamp(700px,65vw,900px)}
+#result-screen .campaign-ticket{position:relative;z-index:1;max-width:460px;padding-top:64px;padding-bottom:160px}
+#result-screen .campaign-ticket-copy>p{font-size:clamp(18px,1.65vw,22px);line-height:1.45;margin:24px 0 0;max-width:440px}
+#result-screen .campaign-ticket-form{margin-top:38px;min-width:0}
+#result-screen .campaign-passengers{position:absolute;right:-4%;bottom:0;width:63%;max-width:780px;aspect-ratio:1122/1402;margin:0;pointer-events:none}
+#result-screen .campaign-passengers img{position:absolute;left:0;top:0;display:block;height:100%;width:auto;max-width:none;user-select:none}
+/* Continue only the empty furniture edge on ultrawide displays. People keep their scale. */
+#result-screen .campaign-furniture-tail{position:absolute;left:calc(153.434679% - 1px);top:0;width:100vw;height:100%;overflow:hidden}
+#result-screen .campaign-demo-note{font-size:13px;line-height:1.5;color:#716451;margin:0 0 22px;max-width:360px}
+#result-screen #campaign-email{display:block;width:100%;min-height:64px;border:1.5px solid #78583f;border-radius:14px;background:#fff2db;padding:17px 20px;color:#563b2b;font:500 20px/1.4 Inter,Arial,sans-serif;outline-offset:3px}
+#result-screen #campaign-email::placeholder{color:#96755c;opacity:1}
+#result-screen #campaign-email[aria-invalid=true]{border-color:#a10f33}
+#result-screen .campaign-consent{display:flex;gap:12px;align-items:center;font-size:16px;line-height:1.45;margin:18px 0 0}
+#result-screen .campaign-consent input{appearance:none;width:25px;height:25px;flex:none;margin:0;border:1.5px solid #78583f;border-radius:5px;background:#fff2db;cursor:pointer;position:relative}
+#result-screen .campaign-consent input:checked{background:#a10f33;border-color:#a10f33}
+#result-screen .campaign-consent input:checked:after{content:'';display:block;position:absolute;left:7px;top:3px;width:7px;height:12px;border:solid #fff2db;border-width:0 2px 2px 0;transform:rotate(45deg)}
+#result-screen .campaign-consent input[aria-invalid=true]{outline:2px solid #a10f33;outline-offset:2px}
+#result-screen .campaign-consent label{cursor:pointer}
+#result-screen .campaign-text-button{display:inline-block;min-height:44px;border:0;background:none;padding:8px 0;color:#563b2b;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;font:500 14px/1.4 Inter,Arial,sans-serif;cursor:pointer}
+#result-screen .campaign-consent .campaign-text-button{font-size:inherit;line-height:inherit;vertical-align:baseline}
+#result-screen .campaign-error{min-height:0;margin:0;color:#a10f33;font-size:14px;line-height:1.4}
+#result-screen .campaign-error:not(:empty){margin:12px 0 0}
+#result-screen #campaign-form>.campaign-cta{width:100%;margin-top:24px}
+#result-screen #campaign-success{padding:24px;border:1px solid #d5b891;border-radius:18px;background:#fff2db}
+#result-screen #campaign-success h3{font-size:34px;line-height:1.12;letter-spacing:-.035em;color:#a10f33;margin:0 0 20px}
+#result-screen #campaign-success>p:not(.campaign-eyebrow):not(.campaign-demo-note){font-size:18px;line-height:1.45;margin:0 0 16px}
+#result-screen .campaign-footer{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:26px;padding-block:40px}
+#result-screen .campaign-footer>img{display:block;width:220px;height:auto}
+#result-screen .campaign-footer nav{display:flex;justify-content:flex-end;gap:28px;flex-wrap:wrap}
+#result-screen .campaign-footer>p{grid-column:1/-1;font-size:12px;line-height:1.5;color:#635f4b;max-width:820px;margin:0}
+#result-screen .campaign-info{color:#563b2b;background:#fff2db;border:0;border-radius:24px;padding:38px;width:min(560px,calc(100% - 32px));max-height:calc(100dvh - 40px);overflow:auto;font-family:Inter,Arial,sans-serif}
+#result-screen .campaign-info::backdrop{background:#29302099}
+#result-screen .campaign-info h2{font-size:30px;line-height:1.15;letter-spacing:-.03em;margin:12px 0 24px;padding-right:24px;color:#a10f33}
+#result-screen .campaign-info-copy p{font-size:16px;line-height:1.5;margin:0 0 18px}
+#result-screen .campaign-info-close{position:absolute;right:10px;top:8px;width:44px;height:44px;font:500 32px Inter;border:0;background:none;color:#563b2b;cursor:pointer}
+#result-screen .campaign-info .campaign-cta{margin-top:24px;width:100%}
+@media(min-width:681px) and (max-width:1000px){
+ #result-screen .campaign-wrap{width:calc(100% - 64px)}
+ #result-screen .campaign-entry-grid{grid-template-columns:46% 54%;min-height:650px}
+ #result-screen .campaign-ticket{padding-top:30px;padding-bottom:140px}
+ #result-screen .campaign-ticket h2{font-size:clamp(32px,4.4vw,44px)}
+ #result-screen .campaign-passengers{width:59%;right:-8%}
+ #result-screen .campaign-ticket-copy>p{font-size:18px;max-width:330px}
+ #result-screen .campaign-ticket-form{margin-top:26px}
+ #result-screen #campaign-email{font-size:18px;min-height:58px;padding:15px}
+ #result-screen .campaign-consent{font-size:14px;gap:10px}
+ #result-screen .campaign-cta{font-size:17px;min-height:54px;padding:14px 12px}
+}
+@media(max-width:680px){
+ #result-screen .campaign-wrap{width:calc(100% - 40px)}
+ #result-screen .campaign-continuation h2{font-size:clamp(32px,8.7vw,46px)}
+ #result-screen .campaign-eyebrow{font-size:12px;margin-bottom:14px}
+ #result-screen .campaign-cta{font-size:16px;min-height:52px;width:100%;padding:14px 12px;border-radius:13px}
+ #result-screen .campaign-entry{scroll-margin-top:24px}
+ #result-screen .campaign-entry-grid{display:flex;flex-direction:column;min-height:0;gap:30px}
+ #result-screen .campaign-ticket{padding:12px 0 0;max-width:440px;width:100%;margin-inline:auto}
+ #result-screen .campaign-ticket-copy>p{font-size:17px;margin-top:20px}
+ #result-screen .campaign-ticket-form{margin-top:26px}
+ #result-screen #campaign-email{min-height:58px;font-size:18px;padding:15px 16px}
+ #result-screen .campaign-consent{font-size:14px;gap:10px;margin-top:12px}
+ #result-screen .campaign-consent input{width:23px;height:23px}
+ #result-screen #campaign-form>.campaign-cta{margin-top:18px}
+ #result-screen #campaign-success h3{font-size:29px}
+ #result-screen .campaign-passengers{position:relative;right:auto;bottom:auto;width:calc(100% + 20px);max-width:480px;align-self:flex-end;margin-right:-20px}
+ #result-screen .campaign-entry:before{height:23%}
+ #result-screen .campaign-footer{grid-template-columns:1fr;gap:22px;padding-block:32px}
+ #result-screen .campaign-footer nav{justify-content:flex-start;gap:12px 24px}
+ #result-screen .campaign-footer>img{width:200px}
+ #result-screen .campaign-info{padding:28px 22px}
+}
+@media(prefers-reduced-motion:reduce){#result-screen .campaign-cta{transition:none}}
+
+#result-screen .campaign-consent-link{white-space:nowrap}

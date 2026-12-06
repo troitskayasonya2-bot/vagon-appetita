@@ -1,0 +1,50 @@
+#start-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  overflow: hidden;
+  color: #513427;
+  background:
+    repeating-linear-gradient(90deg, #ffffff09 0 max(25px, 3.28vw), transparent max(25px, 3.28vw) max(50px, 6.56vw)),
+    linear-gradient(90deg, #bbc682, #cbd48f 40%, #c6d18a 68%, #bbc680);
+}
+.start-canvas { position: absolute; inset: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+.start-canvas > * { position: absolute; box-sizing: border-box; margin: 0; }
+.start-canvas img { display: block; user-select: none; -webkit-user-drag: none; }
+.start-prop { pointer-events: none; }
+#start-title, .start-logos, .start-tagline, .start-description { pointer-events: none; }
+#start-title img { width: 100%; height: 100%; }
+.start-tagline, .start-description {
+  font-family: Inter, sans-serif;
+  font-weight: 500;
+  line-height: 1.25;
+  text-align: center;
+  white-space: nowrap;
+}
+.start-phone-break { display: none; }
+[data-start-layout="phone"] .start-phone-break { display: inline; }
+[data-start-layout="phone"] .start-wide-space { display: none; }
+#start-play {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  background: #b5132c;
+  color: #fff8ea;
+  font-family: Inter, sans-serif;
+  font-weight: 600;
+  line-height: 1.25;
+  white-space: nowrap;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: filter 150ms ease;
+}
+#start-play:disabled { cursor: wait; }
+@media (hover: hover) { #start-play:not(:disabled):hover { filter: brightness(1.07); } }
+#start-play:not(:disabled):active { filter: brightness(.94); }
+#start-play:focus-visible, #start-sound:focus-visible { outline: 3px solid #fff8ea; outline-offset: 5px; }
+#start-status { font: 500 14px/1.3 Inter, sans-serif; text-align: center; }
+#start-transition { position: fixed; inset: 0; z-index: 60; background: #1e1712; }
+body.is-splash #viewport { visibility: hidden; }
+@media (prefers-reduced-motion: reduce) { #start-play { transition: none; } }

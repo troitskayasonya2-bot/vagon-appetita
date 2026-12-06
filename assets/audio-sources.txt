@@ -1,0 +1,23 @@
+Vagon Appetita — sound effects, 2026-11-10
+
+All recordings below are CC0 (public domain), as stated on their individual source pages. Files are bundled locally; the game makes no third-party audio requests.
+
+sfx-train-horn.mp3
+Train horn #1 — DenisChardonnet, BigSoundBank, sound 0277
+https://bigsoundbank.com/avertisseur-sonore-de-train-s0277.html
+Source: https://bigsoundbank.com/UPLOAD/mp3/0277.mp3
+Edited into two short blasts; softened onset/tail, band-limited, short echo.
+
+sfx-ticket-in.mp3
+Whoosh #4 — Joseph SARDIN, BigSoundBank, sound 1796
+https://bigsoundbank.com/whoosh-4-s1796.html
+Source: https://bigsoundbank.com/UPLOAD/mp3/1796.mp3
+Recorded long-rope whoosh; trimmed, slowed, filtered and faded.
+
+sfx-ticket-out.mp3
+Whoosh #6 — Joseph SARDIN, BigSoundBank, sound 1799
+https://bigsoundbank.com/whoosh-6-s1799.html
+Source: https://bigsoundbank.com/UPLOAD/mp3/1799.mp3
+Recorded wooden-sheet whoosh; trimmed, slowed, filtered and faded.
+
+Original calm/game music in sound.js is unchanged.
